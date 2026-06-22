@@ -1,0 +1,68 @@
+/**
+ * Sky Solutions — Design Tokens
+ *
+ * Drop this :root block into any project's global CSS.
+ * All other Sky Solutions styles are built on these variables.
+ */
+
+:root {
+  color-scheme: dark;
+
+  /* ── Core palette ─────────────────────────────────────────── */
+  --sky-navy:  #0a1628;      /* Page background base */
+  --sky-teal:  #29b6f6;      /* Primary brand accent, links, active states */
+  --sky-blue:  #2196f3;      /* Secondary blue, bar fills, interactive */
+  --sky-gold:  #b78316;      /* Attention, gap pressure indicators */
+  --sky-green: #10b981;      /* Positive deltas, success, impact labels */
+  --sky-red:   #ef4444;      /* Risk, error, negative states */
+
+  /* ── Semantic text ────────────────────────────────────────── */
+  --sky-ink:   #f1f5f9;      /* Primary text */
+  --sky-muted: #94a3b8;      /* Secondary / subdued text */
+  --sky-link:  #8bd3ff;      /* Hyperlink color */
+
+  /* ── Surfaces ─────────────────────────────────────────────── */
+  --sky-surface:        rgba(10, 22, 40, 0.68);
+  --sky-surface-raised: rgba(15, 40, 71, 0.72);
+  --sky-paper:          rgba(13, 27, 42, 0.72);
+  --sky-hover:          rgba(33, 150, 243, 0.10);
+  --sky-soft:           rgba(33, 150, 243, 0.08);
+
+  /* ── Borders ──────────────────────────────────────────────── */
+  --sky-line:         rgba(148, 163, 184, 0.16);
+  --sky-panel-border: rgba(125, 164, 196, 0.18);
+
+  /* ── Shadows ──────────────────────────────────────────────── */
+  --sky-shadow:       0 18px 50px rgba(0, 0, 0, 0.24);
+  --sky-panel-shadow: 0 16px 42px rgba(0, 0, 0, 0.24),
+                      inset 0 1px 0 rgba(255, 255, 255, 0.035);
+
+  /* ── Gradients ────────────────────────────────────────────── */
+  --sky-gradient-primary: linear-gradient(135deg, #1565c0 0%, #2196f3 50%, #29b6f6 100%);
+  --sky-gradient-card:    linear-gradient(145deg, rgba(15, 40, 71, 0.58) 0%, rgba(10, 22, 40, 0.86) 100%);
+  --sky-gradient-bar:     linear-gradient(90deg, #29b6f6, #2196f3);
+  --sky-gradient-risk:    linear-gradient(90deg, #ef4444, #f59e0b);
+
+  /* ── Typography ───────────────────────────────────────────── */
+  --sky-font-ui:   Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --sky-font-logo: "Roboto Condensed", "Helvetica Neue", Arial, sans-serif;
+
+  /* ── Radii ────────────────────────────────────────────────── */
+  --sky-radius-sm:  6px;
+  --sky-radius:     8px;
+  --sky-radius-md: 10px;
+  --sky-radius-lg: 14px;
+  --sky-radius-xl: 20px;
+  --sky-radius-pill: 999px;
+
+  /* ── Transitions ──────────────────────────────────────────── */
+  --sky-transition: 160ms ease;
+}
+
+/* ── Page background ────────────────────────────────────────── */
+body {
+  background:
+    radial-gradient(900px 360px at 12% -12%, rgba(33, 150, 243, 0.13), transparent 62%),
+    radial-gradient(920px 380px at 92% -8%,  rgba(41, 182, 246, 0.08), transparent 58%),
+    var(--sky-navy);
+}
